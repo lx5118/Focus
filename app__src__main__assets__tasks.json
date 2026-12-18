@@ -1,0 +1,4412 @@
+[
+  {
+    "category": "Python",
+    "title": "Run your first Python script",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Write and run a script that prints your name and one goal.",
+    "url": "https://cs50.harvard.edu/python/",
+    "id": "fg-001",
+    "practicalOutcome": "Write and run a script that prints your name and one goal.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-002"
+  },
+  {
+    "category": "Python",
+    "title": "Variables mini-lab",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Create variables for a book, subject and study time; print a sentence using them.",
+    "url": "https://docs.python.org/3/tutorial/introduction.html",
+    "id": "fg-002",
+    "practicalOutcome": "Create variables for a book, subject and study time; print a sentence using them.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-003"
+  },
+  {
+    "category": "Python",
+    "title": "Numbers and operators",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Build a tiny calculator for two numbers using +, -, * and /.",
+    "url": "https://www.learnpython.org/",
+    "id": "fg-003",
+    "practicalOutcome": "Build a tiny calculator for two numbers using +, -, * and /.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-004"
+  },
+  {
+    "category": "Python",
+    "title": "String toolkit",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Ask for a name and print it in uppercase, lowercase and title case.",
+    "url": "https://www.w3schools.com/python/python_strings.asp",
+    "id": "fg-004",
+    "practicalOutcome": "Ask for a name and print it in uppercase, lowercase and title case.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-005"
+  },
+  {
+    "category": "Python",
+    "title": "Input and output",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Make a program that asks three questions and prints a neat summary.",
+    "url": "https://cs50.harvard.edu/python/",
+    "id": "fg-005",
+    "practicalOutcome": "Make a program that asks three questions and prints a neat summary.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-006"
+  },
+  {
+    "category": "Python",
+    "title": "If-else decision maker",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Write a program that labels a number as positive, negative or zero.",
+    "url": "https://www.learnpython.org/",
+    "id": "fg-006",
+    "practicalOutcome": "Write a program that labels a number as positive, negative or zero.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-007"
+  },
+  {
+    "category": "Python",
+    "title": "Comparison challenge",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Compare two marks and print which is higher or whether they tie.",
+    "url": "https://docs.python.org/3/tutorial/controlflow.html",
+    "id": "fg-007",
+    "practicalOutcome": "Compare two marks and print which is higher or whether they tie.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-008"
+  },
+  {
+    "category": "Python",
+    "title": "For-loop counter",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Print numbers 1 to 20, then only the even numbers.",
+    "url": "https://cs50.harvard.edu/python/",
+    "id": "fg-008",
+    "practicalOutcome": "Print numbers 1 to 20, then only the even numbers.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-009"
+  },
+  {
+    "category": "Python",
+    "title": "While-loop practice",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Create a countdown that stops at zero.",
+    "url": "https://www.learnpython.org/",
+    "id": "fg-009",
+    "practicalOutcome": "Create a countdown that stops at zero.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-010"
+  },
+  {
+    "category": "Python",
+    "title": "List basics",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Store five favourite subjects in a list and print them one by one.",
+    "url": "https://www.w3schools.com/python/python_lists.asp",
+    "id": "fg-010",
+    "practicalOutcome": "Store five favourite subjects in a list and print them one by one.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-011"
+  },
+  {
+    "category": "Python",
+    "title": "List search",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Check whether a chosen item exists in a list.",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+    "id": "fg-011",
+    "practicalOutcome": "Check whether a chosen item exists in a list.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-012"
+  },
+  {
+    "category": "Python",
+    "title": "Dictionary mini-project",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Store three contacts with names and email placeholders; look up one.",
+    "url": "https://www.w3schools.com/python/python_dictionaries.asp",
+    "id": "fg-012",
+    "practicalOutcome": "Store three contacts with names and email placeholders; look up one.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-013"
+  },
+  {
+    "category": "Python",
+    "title": "Functions starter",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Write a function that converts minutes into seconds.",
+    "url": "https://cs50.harvard.edu/python/",
+    "id": "fg-013",
+    "practicalOutcome": "Write a function that converts minutes into seconds.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-014"
+  },
+  {
+    "category": "Python",
+    "title": "Function with return",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Create a function that returns the larger of two numbers.",
+    "url": "https://www.learnpython.org/",
+    "id": "fg-014",
+    "practicalOutcome": "Create a function that returns the larger of two numbers.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-015"
+  },
+  {
+    "category": "Python",
+    "title": "Try-except safety",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Handle invalid number input without crashing.",
+    "url": "https://docs.python.org/3/tutorial/errors.html",
+    "id": "fg-015",
+    "practicalOutcome": "Handle invalid number input without crashing.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-016"
+  },
+  {
+    "category": "Python",
+    "title": "Read a text file",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Create a text file and write a script that reads it.",
+    "url": "https://automatetheboringstuff.com/",
+    "id": "fg-016",
+    "practicalOutcome": "Create a text file and write a script that reads it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-017"
+  },
+  {
+    "category": "Python",
+    "title": "Write a text file",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Save a short daily study log to a file.",
+    "url": "https://automatetheboringstuff.com/",
+    "id": "fg-017",
+    "practicalOutcome": "Save a short daily study log to a file.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-018"
+  },
+  {
+    "category": "Python",
+    "title": "List comprehension",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Create a list of squares from 1 to 10.",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+    "id": "fg-018",
+    "practicalOutcome": "Create a list of squares from 1 to 10.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-019"
+  },
+  {
+    "category": "Python",
+    "title": "Module exploration",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Import random and simulate a dice roll.",
+    "url": "https://docs.python.org/3/tutorial/modules.html",
+    "id": "fg-019",
+    "practicalOutcome": "Import random and simulate a dice roll.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-020"
+  },
+  {
+    "category": "Python",
+    "title": "Mini project: quiz",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Make a three-question command-line quiz and calculate the score.",
+    "url": "https://cs50.harvard.edu/python/",
+    "id": "fg-020",
+    "practicalOutcome": "Make a three-question command-line quiz and calculate the score.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-021"
+  },
+  {
+    "category": "Python",
+    "title": "Mini project: expense tracker",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Record three expenses and calculate the total.",
+    "url": "https://automatetheboringstuff.com/",
+    "id": "fg-021",
+    "practicalOutcome": "Record three expenses and calculate the total.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-022"
+  },
+  {
+    "category": "Python",
+    "title": "Mini project: file organiser plan",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Write pseudocode for sorting files by extension before coding it.",
+    "url": "https://automatetheboringstuff.com/",
+    "id": "fg-022",
+    "practicalOutcome": "Write pseudocode for sorting files by extension before coding it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-023"
+  },
+  {
+    "category": "Python",
+    "title": "Debug one error",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Intentionally create a small bug, read the traceback and fix it.",
+    "url": "https://docs.python.org/3/tutorial/errors.html",
+    "id": "fg-023",
+    "practicalOutcome": "Intentionally create a small bug, read the traceback and fix it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-024"
+  },
+  {
+    "category": "Python",
+    "title": "Practice 1 exercise",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Solve one beginner Python exercise and explain your solution in a comment.",
+    "url": "https://exercism.org/tracks/python",
+    "id": "fg-024",
+    "practicalOutcome": "Solve one beginner Python exercise and explain your solution in a comment.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-025"
+  },
+  {
+    "category": "Python",
+    "title": "Practice 2 exercises",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Complete two small Python exercises; test edge cases.",
+    "url": "https://exercism.org/tracks/python",
+    "id": "fg-025",
+    "practicalOutcome": "Complete two small Python exercises; test edge cases.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-117"
+  },
+  {
+    "category": "Web",
+    "title": "HTML page skeleton",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Create an HTML page with a title, heading, paragraph and link.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website",
+    "id": "fg-026",
+    "practicalOutcome": "Create an HTML page with a title, heading, paragraph and link.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-027"
+  },
+  {
+    "category": "Web",
+    "title": "HTML headings and paragraphs",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Make a clean page introducing a subject you enjoy.",
+    "url": "https://www.freecodecamp.org/learn/",
+    "id": "fg-027",
+    "practicalOutcome": "Make a clean page introducing a subject you enjoy.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-028"
+  },
+  {
+    "category": "Web",
+    "title": "Add images accessibly",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Add an image with useful alt text to a practice page.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images",
+    "id": "fg-028",
+    "practicalOutcome": "Add an image with useful alt text to a practice page.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-029"
+  },
+  {
+    "category": "Web",
+    "title": "Build a list page",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Create an ordered list of your top five learning goals.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Lists",
+    "id": "fg-029",
+    "practicalOutcome": "Create an ordered list of your top five learning goals.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-030"
+  },
+  {
+    "category": "Web",
+    "title": "HTML forms intro",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Build a form with name and email fields (no real data submission).",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms",
+    "id": "fg-030",
+    "practicalOutcome": "Build a form with name and email fields (no real data submission).",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-031"
+  },
+  {
+    "category": "Web",
+    "title": "CSS selectors",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Style headings and paragraphs using element and class selectors.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics",
+    "id": "fg-031",
+    "practicalOutcome": "Style headings and paragraphs using element and class selectors.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-032"
+  },
+  {
+    "category": "Web",
+    "title": "CSS box model",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Add padding, border and margin to three cards.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model",
+    "id": "fg-032",
+    "practicalOutcome": "Add padding, border and margin to three cards.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-033"
+  },
+  {
+    "category": "Web",
+    "title": "Flexbox layout",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Make a navigation bar using Flexbox.",
+    "url": "https://flexboxfroggy.com/",
+    "id": "fg-033",
+    "practicalOutcome": "Make a navigation bar using Flexbox.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-034"
+  },
+  {
+    "category": "Web",
+    "title": "CSS Grid layout",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Create a responsive two-column card grid.",
+    "url": "https://cssgridgarden.com/",
+    "id": "fg-034",
+    "practicalOutcome": "Create a responsive two-column card grid.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-035"
+  },
+  {
+    "category": "Web",
+    "title": "Responsive design",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Use a media query to adapt a page to narrow screens.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+    "id": "fg-035",
+    "practicalOutcome": "Use a media query to adapt a page to narrow screens.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-036"
+  },
+  {
+    "category": "Web",
+    "title": "Colour and typography",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Choose a restrained colour palette and two readable font sizes.",
+    "url": "https://web.dev/learn/design/",
+    "id": "fg-036",
+    "practicalOutcome": "Choose a restrained colour palette and two readable font sizes.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-037"
+  },
+  {
+    "category": "Web",
+    "title": "Button hover states",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Add hover and focus styles to a button.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/:hover",
+    "id": "fg-037",
+    "practicalOutcome": "Add hover and focus styles to a button.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-038"
+  },
+  {
+    "category": "Web",
+    "title": "JavaScript variables",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Create three variables and log them to the console.",
+    "url": "https://javascript.info/first-steps",
+    "id": "fg-038",
+    "practicalOutcome": "Create three variables and log them to the console.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-039"
+  },
+  {
+    "category": "Web",
+    "title": "JavaScript conditions",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Write an if/else that checks whether a number is even.",
+    "url": "https://javascript.info/ifelse",
+    "id": "fg-039",
+    "practicalOutcome": "Write an if/else that checks whether a number is even.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-040"
+  },
+  {
+    "category": "Web",
+    "title": "JavaScript loops",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Print a multiplication table using a loop.",
+    "url": "https://javascript.info/while-for",
+    "id": "fg-040",
+    "practicalOutcome": "Print a multiplication table using a loop.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-041"
+  },
+  {
+    "category": "Web",
+    "title": "JavaScript arrays",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Store five tasks in an array and print them.",
+    "url": "https://javascript.info/array",
+    "id": "fg-041",
+    "practicalOutcome": "Store five tasks in an array and print them.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-042"
+  },
+  {
+    "category": "Web",
+    "title": "JavaScript functions",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Write a function that calculates GST-free subtotal from a total and rate.",
+    "url": "https://javascript.info/function-basics",
+    "id": "fg-042",
+    "practicalOutcome": "Write a function that calculates GST-free subtotal from a total and rate.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-043"
+  },
+  {
+    "category": "Web",
+    "title": "DOM interaction",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Make a button change a paragraph's text.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting",
+    "id": "fg-043",
+    "practicalOutcome": "Make a button change a paragraph's text.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-044"
+  },
+  {
+    "category": "Web",
+    "title": "Form validation",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Check that a demo form's name field is not empty.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation",
+    "id": "fg-044",
+    "practicalOutcome": "Check that a demo form's name field is not empty.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-045"
+  },
+  {
+    "category": "Web",
+    "title": "Mini project: profile card",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Build a responsive profile card with HTML and CSS.",
+    "url": "https://www.freecodecamp.org/learn/",
+    "id": "fg-045",
+    "practicalOutcome": "Build a responsive profile card with HTML and CSS.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-046"
+  },
+  {
+    "category": "Web",
+    "title": "Mini project: study landing page",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Create a one-page landing page for a study group.",
+    "url": "https://www.theodinproject.com/",
+    "id": "fg-046",
+    "practicalOutcome": "Create a one-page landing page for a study group.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-047"
+  },
+  {
+    "category": "Web",
+    "title": "Mini project: task list",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Add tasks to a page using JavaScript DOM methods.",
+    "url": "https://www.theodinproject.com/",
+    "id": "fg-047",
+    "practicalOutcome": "Add tasks to a page using JavaScript DOM methods.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-048"
+  },
+  {
+    "category": "Web",
+    "title": "Accessibility pass",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Add labels, alt text and keyboard-friendly focus styles.",
+    "url": "https://web.dev/learn/accessibility/",
+    "id": "fg-048",
+    "practicalOutcome": "Add labels, alt text and keyboard-friendly focus styles.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-049"
+  },
+  {
+    "category": "Web",
+    "title": "Inspect a website layout",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Recreate one simple section of a website for practice, not copying assets.",
+    "url": "https://www.frontendmentor.io/challenges",
+    "id": "fg-049",
+    "practicalOutcome": "Recreate one simple section of a website for practice, not copying assets.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-119"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "What is version control?",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Read the overview and write one sentence explaining why Git is useful.",
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+    "id": "fg-050",
+    "practicalOutcome": "Read the overview and write one sentence explaining why Git is useful.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-051"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Install and configure Git",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Learn what user.name and user.email mean; configure a practice environment.",
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup",
+    "id": "fg-051",
+    "practicalOutcome": "Learn what user.name and user.email mean; configure a practice environment.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-052"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Create your first repository",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Create a repository for a tiny practice project.",
+    "url": "https://docs.github.com/en/get-started/quickstart/create-a-repo",
+    "id": "fg-052",
+    "practicalOutcome": "Create a repository for a tiny practice project.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-053"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Stage and commit",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Make one change, stage it and create a commit with a clear message.",
+    "url": "https://git-scm.com/docs/gittutorial",
+    "id": "fg-053",
+    "practicalOutcome": "Make one change, stage it and create a commit with a clear message.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-054"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Read git status",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Change a file and use status to understand the working tree.",
+    "url": "https://git-scm.com/docs/git-status",
+    "id": "fg-054",
+    "practicalOutcome": "Change a file and use status to understand the working tree.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-055"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Explore commit history",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "View the history and identify what a commit records.",
+    "url": "https://git-scm.com/docs/git-log",
+    "id": "fg-055",
+    "practicalOutcome": "View the history and identify what a commit records.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-056"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Create a branch",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Create a branch for a small feature and switch to it.",
+    "url": "https://docs.github.com/en/get-started/using-git/about-git",
+    "id": "fg-056",
+    "practicalOutcome": "Create a branch for a small feature and switch to it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-057"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Merge concept",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Read about merging and draw a tiny branch diagram.",
+    "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+    "id": "fg-057",
+    "practicalOutcome": "Read about merging and draw a tiny branch diagram.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-058"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "GitHub Skills: first steps",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Complete one short GitHub Skills lesson.",
+    "url": "https://skills.github.com/",
+    "id": "fg-058",
+    "practicalOutcome": "Complete one short GitHub Skills lesson.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-059"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Write a README",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Write a README with project purpose, setup and usage sections.",
+    "url": "https://www.makeareadme.com/",
+    "id": "fg-059",
+    "practicalOutcome": "Write a README with project purpose, setup and usage sections.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-060"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Linux: navigate folders",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Practise pwd, ls and cd in a safe practice shell.",
+    "url": "https://linuxjourney.com/",
+    "id": "fg-060",
+    "practicalOutcome": "Practise pwd, ls and cd in a safe practice shell.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-061"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Linux: create and move files",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Practise mkdir, touch and cp in a temporary folder.",
+    "url": "https://linuxjourney.com/",
+    "id": "fg-061",
+    "practicalOutcome": "Practise mkdir, touch and cp in a temporary folder.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-062"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Linux permissions concept",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Learn what read, write and execute permissions mean.",
+    "url": "https://linuxjourney.com/",
+    "id": "fg-062",
+    "practicalOutcome": "Learn what read, write and execute permissions mean.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-063"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Command line basics",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Complete one lesson on the command line.",
+    "url": "https://missing.csail.mit.edu/",
+    "id": "fg-063",
+    "practicalOutcome": "Complete one lesson on the command line.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-064"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Understand processes",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Learn what a process is and how an operating system manages it.",
+    "url": "https://missing.csail.mit.edu/",
+    "id": "fg-064",
+    "practicalOutcome": "Learn what a process is and how an operating system manages it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-121"
+  },
+  {
+    "category": "SQL",
+    "title": "What is a database?",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Read the intro and note the difference between a table and a database.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-065",
+    "practicalOutcome": "Read the intro and note the difference between a table and a database.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-066"
+  },
+  {
+    "category": "SQL",
+    "title": "SELECT basics",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Write a SELECT query to retrieve two columns from a sample table.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-066",
+    "practicalOutcome": "Write a SELECT query to retrieve two columns from a sample table.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-067"
+  },
+  {
+    "category": "SQL",
+    "title": "WHERE filters",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Filter rows using a simple condition.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-067",
+    "practicalOutcome": "Filter rows using a simple condition.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-068"
+  },
+  {
+    "category": "SQL",
+    "title": "ORDER BY",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Sort a result by one column in ascending and descending order.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-068",
+    "practicalOutcome": "Sort a result by one column in ascending and descending order.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-069"
+  },
+  {
+    "category": "SQL",
+    "title": "LIMIT results",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Return only the first five rows from a sample query.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-069",
+    "practicalOutcome": "Return only the first five rows from a sample query.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-070"
+  },
+  {
+    "category": "SQL",
+    "title": "COUNT and aggregates",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Use COUNT and one other aggregate function.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-070",
+    "practicalOutcome": "Use COUNT and one other aggregate function.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-071"
+  },
+  {
+    "category": "SQL",
+    "title": "GROUP BY",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Group sample records by a category.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-071",
+    "practicalOutcome": "Group sample records by a category.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-072"
+  },
+  {
+    "category": "SQL",
+    "title": "JOIN concept",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Draw how two tables connect through a common key.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-072",
+    "practicalOutcome": "Draw how two tables connect through a common key.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-073"
+  },
+  {
+    "category": "SQL",
+    "title": "INNER JOIN practice",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Complete one JOIN exercise.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-073",
+    "practicalOutcome": "Complete one JOIN exercise.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-074"
+  },
+  {
+    "category": "SQL",
+    "title": "Create a table",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Read how CREATE TABLE defines columns and types.",
+    "url": "https://www.postgresql.org/docs/current/tutorial-table.html",
+    "id": "fg-074",
+    "practicalOutcome": "Read how CREATE TABLE defines columns and types.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-075"
+  },
+  {
+    "category": "SQL",
+    "title": "Insert sample rows",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Write an INSERT statement for fictional sample data.",
+    "url": "https://www.postgresql.org/docs/current/tutorial-populate.html",
+    "id": "fg-075",
+    "practicalOutcome": "Write an INSERT statement for fictional sample data.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-076"
+  },
+  {
+    "category": "SQL",
+    "title": "Update and delete safely",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Learn UPDATE and DELETE syntax using tutorial examples; don't run on real data.",
+    "url": "https://www.postgresql.org/docs/current/dml.html",
+    "id": "fg-076",
+    "practicalOutcome": "Learn UPDATE and DELETE syntax using tutorial examples; don't run on real data.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-122"
+  },
+  {
+    "category": "Computer Science",
+    "title": "Binary numbers",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Convert five small decimal numbers to binary by hand.",
+    "url": "https://www.khanacademy.org/computing/computer-science/cryptography",
+    "id": "fg-077",
+    "practicalOutcome": "Convert five small decimal numbers to binary by hand.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-078"
+  },
+  {
+    "category": "Computer Science",
+    "title": "How the internet works",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Explain client, server and request in three lines.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+    "id": "fg-078",
+    "practicalOutcome": "Explain client, server and request in three lines.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-079"
+  },
+  {
+    "category": "Computer Science",
+    "title": "HTTP request basics",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Identify GET and POST in a beginner guide.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods",
+    "id": "fg-079",
+    "practicalOutcome": "Identify GET and POST in a beginner guide.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-080"
+  },
+  {
+    "category": "Computer Science",
+    "title": "Data structures: stack",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Draw a stack and trace three push/pop operations.",
+    "url": "https://visualgo.net/en/list",
+    "id": "fg-080",
+    "practicalOutcome": "Draw a stack and trace three push/pop operations.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-081"
+  },
+  {
+    "category": "Computer Science",
+    "title": "Data structures: queue",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Draw a queue and trace three enqueue/dequeue operations.",
+    "url": "https://visualgo.net/en/list",
+    "id": "fg-081",
+    "practicalOutcome": "Draw a queue and trace three enqueue/dequeue operations.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-082"
+  },
+  {
+    "category": "Computer Science",
+    "title": "Big-O intuition",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Compare why one loop is usually simpler than a nested loop.",
+    "url": "https://www.khanacademy.org/computing/computer-science/algorithms",
+    "id": "fg-082",
+    "practicalOutcome": "Compare why one loop is usually simpler than a nested loop.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-083"
+  },
+  {
+    "category": "Computer Science",
+    "title": "Algorithms: binary search",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Trace binary search on a sorted list of eight numbers.",
+    "url": "https://visualgo.net/en/search",
+    "id": "fg-083",
+    "practicalOutcome": "Trace binary search on a sorted list of eight numbers.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-084"
+  },
+  {
+    "category": "Computer Science",
+    "title": "CS50x lecture snippet",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Watch a short section and write one idea you learned.",
+    "url": "https://cs50.harvard.edu/x/",
+    "id": "fg-084",
+    "practicalOutcome": "Watch a short section and write one idea you learned.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-085"
+  },
+  {
+    "category": "Computer Science",
+    "title": "Debugging mindset",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Read a debugging guide and write a reproducible bug report.",
+    "url": "https://missing.csail.mit.edu/",
+    "id": "fg-085",
+    "practicalOutcome": "Read a debugging guide and write a reproducible bug report.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-086"
+  },
+  {
+    "category": "Computer Science",
+    "title": "Computer memory basics",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Learn the difference between RAM and storage.",
+    "url": "https://www.khanacademy.org/computing/computer-science",
+    "id": "fg-086",
+    "practicalOutcome": "Learn the difference between RAM and storage.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-123"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "Cybersecurity ethics",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Read the rules: only test systems you own or have explicit permission to test.",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "id": "fg-087",
+    "practicalOutcome": "Read the rules: only test systems you own or have explicit permission to test.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-088"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "picoCTF: general skills",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Start a beginner challenge in the authorised picoCTF practice environment.",
+    "url": "https://picoctf.org/",
+    "id": "fg-088",
+    "practicalOutcome": "Start a beginner challenge in the authorised picoCTF practice environment.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-089"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "OverTheWire Bandit: intro",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Read the Bandit game instructions and rules before starting.",
+    "url": "https://overthewire.org/wargames/bandit/",
+    "id": "fg-089",
+    "practicalOutcome": "Read the Bandit game instructions and rules before starting.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-090"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "Web security: access control",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Read the beginner overview of access control risks.",
+    "url": "https://portswigger.net/web-security/access-control",
+    "id": "fg-090",
+    "practicalOutcome": "Read the beginner overview of access control risks.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-091"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "Web security: authentication",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Learn common authentication weaknesses from the legal training academy.",
+    "url": "https://portswigger.net/web-security/authentication",
+    "id": "fg-091",
+    "practicalOutcome": "Learn common authentication weaknesses from the legal training academy.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-092"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "OWASP Top 10 overview",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Choose one risk and write a two-line plain-English explanation.",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "id": "fg-092",
+    "practicalOutcome": "Choose one risk and write a two-line plain-English explanation.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-093"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "Password safety concepts",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Learn why unique passwords and a password manager matter.",
+    "url": "https://www.cisa.gov/secure-our-world",
+    "id": "fg-093",
+    "practicalOutcome": "Learn why unique passwords and a password manager matter.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-094"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "Phishing awareness",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Identify three warning signs in a sample phishing-awareness guide.",
+    "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+    "id": "fg-094",
+    "practicalOutcome": "Identify three warning signs in a sample phishing-awareness guide.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-095"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "Threat modelling basics",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "List assets, possible threats and one mitigation for a fictional notes app.",
+    "url": "https://owasp.org/www-community/Threat_Modeling",
+    "id": "fg-095",
+    "practicalOutcome": "List assets, possible threats and one mitigation for a fictional notes app.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-096"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "PortSwigger learning path",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Complete one introductory lesson in the legal Web Security Academy.",
+    "url": "https://portswigger.net/web-security",
+    "id": "fg-096",
+    "practicalOutcome": "Complete one introductory lesson in the legal Web Security Academy.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-124"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: command-line calculator",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Plan inputs, operations and error handling for a small calculator.",
+    "url": "https://cs50.harvard.edu/python/",
+    "id": "fg-097",
+    "practicalOutcome": "Plan inputs, operations and error handling for a small calculator.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-098"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: flashcard app plan",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Sketch the data model and three screens for a flashcard app.",
+    "url": "https://www.theodinproject.com/",
+    "id": "fg-098",
+    "practicalOutcome": "Sketch the data model and three screens for a flashcard app.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-099"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: study timer prototype",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Write the features and states for a simple study timer.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+    "id": "fg-099",
+    "practicalOutcome": "Write the features and states for a simple study timer.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-100"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: personal portfolio",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Draft a headline, about section and three project placeholders.",
+    "url": "https://www.freecodecamp.org/learn/",
+    "id": "fg-100",
+    "practicalOutcome": "Draft a headline, about section and three project placeholders.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-101"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: expense tracker data model",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Design fields for date, category, amount and note using fictional data.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-101",
+    "practicalOutcome": "Design fields for date, category, amount and note using fictional data.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-102"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: notes app features",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Write five user stories for a notes app and prioritise them.",
+    "url": "https://www.theodinproject.com/",
+    "id": "fg-102",
+    "practicalOutcome": "Write five user stories for a notes app and prioritise them.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-103"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: file organiser",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Define safe rules for sorting copies of sample files by extension.",
+    "url": "https://automatetheboringstuff.com/",
+    "id": "fg-103",
+    "practicalOutcome": "Define safe rules for sorting copies of sample files by extension.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-104"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: quiz app",
+    "minutes": 15,
+    "level": "Advanced",
+    "objective": "Write five questions and decide how scoring should work.",
+    "url": "https://cs50.harvard.edu/python/",
+    "id": "fg-104",
+    "practicalOutcome": "Write five questions and decide how scoring should work.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "advanced",
+      "hands-on"
+    ],
+    "nextMission": "fg-105"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: weather dashboard design",
+    "minutes": 15,
+    "level": "Advanced",
+    "objective": "Sketch a dashboard and list the data it would need.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+    "id": "fg-105",
+    "practicalOutcome": "Sketch a dashboard and list the data it would need.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "advanced",
+      "hands-on"
+    ],
+    "nextMission": "fg-106"
+  },
+  {
+    "category": "Projects",
+    "title": "Project: README polish",
+    "minutes": 15,
+    "level": "Advanced",
+    "objective": "Add screenshots placeholders, features and setup instructions to a project README.",
+    "url": "https://www.makeareadme.com/",
+    "id": "fg-106",
+    "practicalOutcome": "Add screenshots placeholders, features and setup instructions to a project README.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "advanced",
+      "hands-on"
+    ],
+    "nextMission": "fg-125"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Freelancing: choose one service",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Pick one beginner-friendly service you could eventually offer after exams.",
+    "url": "https://www.upwork.com/resources/how-to-become-a-freelancer",
+    "id": "fg-107",
+    "practicalOutcome": "Pick one beginner-friendly service you could eventually offer after exams.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-108"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Freelancing: define a client problem",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Write one sentence describing a problem your chosen service solves.",
+    "url": "https://www.upwork.com/resources/how-to-become-a-freelancer",
+    "id": "fg-108",
+    "practicalOutcome": "Write one sentence describing a problem your chosen service solves.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-109"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Portfolio: project description",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Write a problem, approach and outcome template for one project.",
+    "url": "https://www.freecodecamp.org/news/how-to-build-a-developer-portfolio-website/",
+    "id": "fg-109",
+    "practicalOutcome": "Write a problem, approach and outcome template for one project.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-110"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Client communication",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Draft three clear questions to ask before starting a project.",
+    "url": "https://www.upwork.com/resources/how-to-write-a-proposal",
+    "id": "fg-110",
+    "practicalOutcome": "Draft three clear questions to ask before starting a project.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-111"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Proposal structure",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Read a proposal guide and outline a short proposal; do not send it.",
+    "url": "https://www.upwork.com/resources/how-to-write-a-proposal",
+    "id": "fg-111",
+    "practicalOutcome": "Read a proposal guide and outline a short proposal; do not send it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-112"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Pricing basics",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Learn the difference between hourly and fixed-price work.",
+    "url": "https://www.upwork.com/resources/how-to-price-freelance-work",
+    "id": "fg-112",
+    "practicalOutcome": "Learn the difference between hourly and fixed-price work.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-113"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Professional profile",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "List skills and evidence you could add to a future profile after building projects.",
+    "url": "https://www.linkedin.com/help/linkedin",
+    "id": "fg-113",
+    "practicalOutcome": "List skills and evidence you could add to a future profile after building projects.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-114"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "GitHub profile cleanup",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Plan a profile README and pin only your strongest projects.",
+    "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile",
+    "id": "fg-114",
+    "practicalOutcome": "Plan a profile README and pin only your strongest projects.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-115"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Explain a project simply",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Describe one project in 60 words for a non-technical person.",
+    "url": "https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/",
+    "id": "fg-115",
+    "practicalOutcome": "Describe one project in 60 words for a non-technical person.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-116"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Post-exam weekly plan",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Sketch a sustainable 4-session weekly tech-learning routine for after JEE.",
+    "url": "https://roadmap.sh/",
+    "id": "fg-116",
+    "practicalOutcome": "Sketch a sustainable 4-session weekly tech-learning routine for after JEE.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-126"
+  },
+  {
+    "category": "Python",
+    "title": "Trace a loop by hand",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Predict the output of a five-line loop before running it.",
+    "url": "https://pythontutor.com/",
+    "id": "fg-117",
+    "practicalOutcome": "Predict the output of a five-line loop before running it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-118"
+  },
+  {
+    "category": "Python",
+    "title": "Write three test cases",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Test a function with normal, boundary and invalid inputs.",
+    "url": "https://exercism.org/tracks/python",
+    "id": "fg-118",
+    "practicalOutcome": "Test a function with normal, boundary and invalid inputs.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-127"
+  },
+  {
+    "category": "Web",
+    "title": "Recreate a simple pricing card",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Build one responsive pricing card using HTML and CSS.",
+    "url": "https://www.frontendmentor.io/challenges",
+    "id": "fg-119",
+    "practicalOutcome": "Build one responsive pricing card using HTML and CSS.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-120"
+  },
+  {
+    "category": "Web",
+    "title": "Learn semantic HTML",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Replace generic divs with suitable semantic elements in a demo page.",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Semantics",
+    "id": "fg-120",
+    "practicalOutcome": "Replace generic divs with suitable semantic elements in a demo page.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-134"
+  },
+  {
+    "category": "Git & Linux",
+    "title": "Understand .gitignore",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Create a sample .gitignore and explain one ignored file pattern.",
+    "url": "https://git-scm.com/docs/gitignore",
+    "id": "fg-121",
+    "practicalOutcome": "Create a sample .gitignore and explain one ignored file pattern.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-141"
+  },
+  {
+    "category": "SQL",
+    "title": "Use DISTINCT",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Write a query that returns unique values from one column.",
+    "url": "https://sqlbolt.com/",
+    "id": "fg-122",
+    "practicalOutcome": "Write a query that returns unique values from one column.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-148"
+  },
+  {
+    "category": "Computer Science",
+    "title": "Trace a sorting algorithm",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Follow bubble sort on five numbers and count comparisons.",
+    "url": "https://visualgo.net/en/sorting",
+    "id": "fg-123",
+    "practicalOutcome": "Follow bubble sort on five numbers and count comparisons.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-155"
+  },
+  {
+    "category": "Cybersecurity",
+    "title": "Learn secure updates",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Write why software updates reduce security risk.",
+    "url": "https://www.cisa.gov/secure-our-world",
+    "id": "fg-124",
+    "practicalOutcome": "Write why software updates reduce security risk.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-162"
+  },
+  {
+    "category": "Projects",
+    "title": "Write a project acceptance checklist",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Create five checks that tell you when a mini-project is finished.",
+    "url": "https://www.theodinproject.com/",
+    "id": "fg-125",
+    "practicalOutcome": "Create five checks that tell you when a mini-project is finished.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-169"
+  },
+  {
+    "category": "Career & Freelancing",
+    "title": "Build a skills evidence list",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "For each claimed skill, list one project or exercise that proves it.",
+    "url": "https://www.freecodecamp.org/news/",
+    "id": "fg-126",
+    "practicalOutcome": "For each claimed skill, list one project or exercise that proves it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-176"
+  },
+  {
+    "id": "fg-127",
+    "category": "Python",
+    "title": "Parse a CSV safely",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Read a small CSV file with csv.DictReader and print a selected column.",
+    "url": "https://docs.python.org/3/library/csv.html",
+    "practicalOutcome": "Create a script that reads a CSV and reports three useful values.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-128"
+  },
+  {
+    "id": "fg-128",
+    "category": "Python",
+    "title": "Handle errors deliberately",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Use try/except/else/finally around a conversion that can fail.",
+    "url": "https://docs.python.org/3/tutorial/errors.html",
+    "practicalOutcome": "Run valid and invalid inputs and show a helpful error message.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-129"
+  },
+  {
+    "id": "fg-129",
+    "category": "Python",
+    "title": "Write reusable functions",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Turn repeated logic into a function with parameters and a return value.",
+    "url": "https://cs50.harvard.edu/python/",
+    "practicalOutcome": "Write and test two small functions with different inputs.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-130"
+  },
+  {
+    "id": "fg-130",
+    "category": "Python",
+    "title": "Use list comprehensions",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Transform and filter a list using a comprehension.",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html",
+    "practicalOutcome": "Create a filtered list and explain its condition.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-131"
+  },
+  {
+    "id": "fg-131",
+    "category": "Python",
+    "title": "Work with JSON data",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Load a JSON file, update one field and save it back.",
+    "url": "https://docs.python.org/3/library/json.html",
+    "practicalOutcome": "Produce a modified JSON file without losing other fields.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-132"
+  },
+  {
+    "id": "fg-132",
+    "category": "Python",
+    "title": "Build a command-line quiz",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Create a three-question quiz with score tracking.",
+    "url": "https://automatetheboringstuff.com/",
+    "practicalOutcome": "Run the quiz and display the final score.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-133"
+  },
+  {
+    "id": "fg-133",
+    "category": "Python",
+    "title": "Explore Python modules",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Import a standard-library module and use one useful function.",
+    "url": "https://docs.python.org/3/tutorial/modules.html",
+    "practicalOutcome": "Create a small script using pathlib or random.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "python",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-134",
+    "category": "Web",
+    "title": "Build a semantic page skeleton",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Create a page using header, nav, main, section and footer.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website",
+    "practicalOutcome": "Create a readable HTML page with meaningful landmarks.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-135"
+  },
+  {
+    "id": "fg-135",
+    "category": "Web",
+    "title": "Style a responsive card",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Use CSS flexbox and a media query for a content card.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox",
+    "practicalOutcome": "Card adapts without horizontal overflow at narrow width.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-136"
+  },
+  {
+    "id": "fg-136",
+    "category": "Web",
+    "title": "Make a form accessible",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Add labels, required fields and useful input types.",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms",
+    "practicalOutcome": "Create a form where every field has an associated label.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-137"
+  },
+  {
+    "id": "fg-137",
+    "category": "Web",
+    "title": "Use JavaScript array methods",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Transform sample data with map, filter and find.",
+    "url": "https://javascript.info/array-methods",
+    "practicalOutcome": "Display a filtered result and one derived value.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-138"
+  },
+  {
+    "id": "fg-138",
+    "category": "Web",
+    "title": "Persist a preference",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Save a harmless UI preference with localStorage.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+    "practicalOutcome": "Reload the page and verify the preference remains.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-139"
+  },
+  {
+    "id": "fg-139",
+    "category": "Web",
+    "title": "Debug a layout",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Use browser devtools to inspect one overflowing element.",
+    "url": "https://developer.chrome.com/docs/devtools/",
+    "practicalOutcome": "Identify the responsible CSS rule and correct it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-140"
+  },
+  {
+    "id": "fg-140",
+    "category": "Web",
+    "title": "Fetch public JSON",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Use fetch with loading and error states on a public demo endpoint.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+    "practicalOutcome": "Render a result and handle a failed request gracefully.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "web",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-141",
+    "category": "Git & Linux",
+    "title": "Inspect your working directory",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Use pwd, ls -la and find to inspect a practice folder.",
+    "url": "https://linuxjourney.com/",
+    "practicalOutcome": "Write down the current path and locate three file types.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-142"
+  },
+  {
+    "id": "fg-142",
+    "category": "Git & Linux",
+    "title": "Create a clean Git history",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Initialize a repository and make two descriptive commits.",
+    "url": "https://git-scm.com/book/en/v2",
+    "practicalOutcome": "Show status and a two-commit log.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-143"
+  },
+  {
+    "id": "fg-143",
+    "category": "Git & Linux",
+    "title": "Understand branches",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Create a feature branch, edit a file and merge it locally.",
+    "url": "https://docs.github.com/en/get-started/using-git/about-git",
+    "practicalOutcome": "Merge a small change and explain HEAD.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-144"
+  },
+  {
+    "id": "fg-144",
+    "category": "Git & Linux",
+    "title": "Search text with grep",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Search a sample text file using grep and a case-insensitive flag.",
+    "url": "https://missing.csail.mit.edu/",
+    "practicalOutcome": "Return only matching lines from a provided practice file.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-145"
+  },
+  {
+    "id": "fg-145",
+    "category": "Git & Linux",
+    "title": "Inspect file permissions",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Read permission bits with ls -l and explain one example.",
+    "url": "https://linuxjourney.com/lesson/file-permissions",
+    "practicalOutcome": "Explain owner, group and other permissions for one file.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-146"
+  },
+  {
+    "id": "fg-146",
+    "category": "Git & Linux",
+    "title": "Undo a safe Git mistake",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Use git restore on an unstaged practice-file change.",
+    "url": "https://git-scm.com/docs/git-restore",
+    "practicalOutcome": "Restore the file and verify clean status.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-147"
+  },
+  {
+    "id": "fg-147",
+    "category": "Git & Linux",
+    "title": "Write a shell alias",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Create a harmless alias for a frequently used command.",
+    "url": "https://missing.csail.mit.edu/",
+    "practicalOutcome": "Run the alias and explain where it is configured.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "git-&-linux",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-148",
+    "category": "SQL",
+    "title": "Filter rows with WHERE",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Write a query filtering rows by two conditions.",
+    "url": "https://sqlbolt.com/",
+    "practicalOutcome": "Return only rows matching both conditions.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-149"
+  },
+  {
+    "id": "fg-149",
+    "category": "SQL",
+    "title": "Summarise with GROUP BY",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Count records per category using GROUP BY.",
+    "url": "https://sqlbolt.com/",
+    "practicalOutcome": "Produce a grouped count with a clear column alias.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-150"
+  },
+  {
+    "id": "fg-150",
+    "category": "SQL",
+    "title": "Join related tables",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Join two sample tables using a shared key.",
+    "url": "https://sqlbolt.com/",
+    "practicalOutcome": "Return a combined result and identify the join key.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-151"
+  },
+  {
+    "id": "fg-151",
+    "category": "SQL",
+    "title": "Sort and limit results",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Use ORDER BY and LIMIT to find top records.",
+    "url": "https://www.postgresql.org/docs/current/queries-order.html",
+    "practicalOutcome": "Return the five highest values in descending order.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-152"
+  },
+  {
+    "id": "fg-152",
+    "category": "SQL",
+    "title": "Use NULL correctly",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Compare IS NULL with equality comparisons.",
+    "url": "https://www.postgresql.org/docs/current/functions-comparison.html",
+    "practicalOutcome": "Write a query that finds missing values.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-153"
+  },
+  {
+    "id": "fg-153",
+    "category": "SQL",
+    "title": "Design a primary key",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Choose a primary key for a small library table.",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "practicalOutcome": "Explain why the chosen key uniquely identifies a row.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-154"
+  },
+  {
+    "id": "fg-154",
+    "category": "SQL",
+    "title": "Prevent duplicate values",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Add a UNIQUE constraint to a sample column.",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "practicalOutcome": "Demonstrate that duplicate values are rejected.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "sql",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-155",
+    "category": "Computer Science",
+    "title": "Trace binary search",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Trace binary search on a sorted list by hand.",
+    "url": "https://visualgo.net/en",
+    "practicalOutcome": "Record each midpoint and the remaining search interval.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-156"
+  },
+  {
+    "id": "fg-156",
+    "category": "Computer Science",
+    "title": "Compare stack and queue",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Model browser history as a stack and a print line as a queue.",
+    "url": "https://www.cs.usfca.edu/~galles/visualization/Algorithms.html",
+    "practicalOutcome": "Explain which end receives and removes each item.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-157"
+  },
+  {
+    "id": "fg-157",
+    "category": "Computer Science",
+    "title": "Estimate algorithm growth",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Compare n and n squared operations for two input sizes.",
+    "url": "https://www.bigocheatsheet.com/",
+    "practicalOutcome": "Calculate operation counts for n=10 and n=100.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-158"
+  },
+  {
+    "id": "fg-158",
+    "category": "Computer Science",
+    "title": "Trace recursion",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Trace a recursive sum function for a small input.",
+    "url": "https://www.geeksforgeeks.org/recursion/",
+    "practicalOutcome": "List the calls and the point where recursion stops.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-159"
+  },
+  {
+    "id": "fg-159",
+    "category": "Computer Science",
+    "title": "Understand hashing",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Explain how a key-value lookup uses a hash table.",
+    "url": "https://www.cs.usfca.edu/~galles/visualization/OpenHash.html",
+    "practicalOutcome": "Describe collisions and one collision-handling idea.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-160"
+  },
+  {
+    "id": "fg-160",
+    "category": "Computer Science",
+    "title": "Explore HTTP requests",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Inspect method, status code and headers in a sample request.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+    "practicalOutcome": "Explain the difference between request and response.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-161"
+  },
+  {
+    "id": "fg-161",
+    "category": "Computer Science",
+    "title": "Map a data structure",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Choose a structure for a contact lookup and justify it.",
+    "url": "https://visualgo.net/en",
+    "practicalOutcome": "State the operations needed and why the structure fits.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "computer-science",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-162",
+    "category": "Cybersecurity",
+    "title": "Learn safe lab boundaries",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Read the rules of a deliberately vulnerable training lab.",
+    "url": "https://portswigger.net/web-security",
+    "practicalOutcome": "Write down the authorised scope and stay inside the lab.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-163"
+  },
+  {
+    "id": "fg-163",
+    "category": "Cybersecurity",
+    "title": "Understand password storage",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Learn why salts and slow password hashing matter.",
+    "url": "https://owasp.org/www-project-cheat-sheets/cheatsheets/Password_Storage_Cheat_Sheet.html",
+    "practicalOutcome": "Explain why storing plaintext passwords is unsafe.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-164"
+  },
+  {
+    "id": "fg-164",
+    "category": "Cybersecurity",
+    "title": "Inspect HTTPS basics",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Learn what TLS protects and what it does not.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Transport_Layer_Security",
+    "practicalOutcome": "List confidentiality, integrity and authentication in your own words.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-165"
+  },
+  {
+    "id": "fg-165",
+    "category": "Cybersecurity",
+    "title": "Practice Linux permissions in a lab",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Complete a beginner Bandit lesson using its official environment.",
+    "url": "https://overthewire.org/wargames/bandit/",
+    "practicalOutcome": "Complete one level without testing unrelated systems.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-166"
+  },
+  {
+    "id": "fg-166",
+    "category": "Cybersecurity",
+    "title": "Read an OWASP risk",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Study one OWASP Top 10 category and its prevention guidance.",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "practicalOutcome": "Summarise the risk and one defensive control.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-167"
+  },
+  {
+    "id": "fg-167",
+    "category": "Cybersecurity",
+    "title": "Recognise phishing signals",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Review an awareness guide and identify common warning signs.",
+    "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+    "practicalOutcome": "List three signals and a safe reporting action.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-168"
+  },
+  {
+    "id": "fg-168",
+    "category": "Cybersecurity",
+    "title": "Explore picoCTF practice",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Choose an introductory challenge in the official practice platform.",
+    "url": "https://picoctf.org/",
+    "practicalOutcome": "Complete one beginner challenge within the platform rules.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "cybersecurity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-169",
+    "category": "Projects",
+    "title": "Write a project problem statement",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Define the user, problem and desired outcome for a tiny app.",
+    "url": "https://www.atlassian.com/agile/product-management/requirements",
+    "practicalOutcome": "Write a three-sentence problem statement.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-170"
+  },
+  {
+    "id": "fg-170",
+    "category": "Projects",
+    "title": "Sketch a minimum viable feature set",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Separate must-have features from later enhancements.",
+    "url": "https://www.productplan.com/glossary/minimum-viable-product/",
+    "practicalOutcome": "Create a list of three must-haves and three later ideas.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-171"
+  },
+  {
+    "id": "fg-171",
+    "category": "Projects",
+    "title": "Create a test checklist",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Write happy-path, invalid-input and empty-state checks.",
+    "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+    "practicalOutcome": "Create at least five repeatable checks.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-172"
+  },
+  {
+    "id": "fg-172",
+    "category": "Projects",
+    "title": "Add a useful README",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Document purpose, setup, usage and limitations.",
+    "url": "https://www.makeareadme.com/",
+    "practicalOutcome": "Write a README another beginner can follow.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-173"
+  },
+  {
+    "id": "fg-173",
+    "category": "Projects",
+    "title": "Plan a small release",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Define version, changes and known issues for a tiny project.",
+    "url": "https://semver.org/",
+    "practicalOutcome": "Draft a release note with a version number.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-174"
+  },
+  {
+    "id": "fg-174",
+    "category": "Projects",
+    "title": "Review project accessibility",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Check labels, contrast, focus order and text scaling.",
+    "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+    "practicalOutcome": "Record three findings and fix one.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-175"
+  },
+  {
+    "id": "fg-175",
+    "category": "Projects",
+    "title": "Make a project demo plan",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Prepare a 60-second walkthrough of a working feature.",
+    "url": "https://github.com/readme/guides",
+    "practicalOutcome": "Write a short demo sequence with expected output.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "projects",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-176",
+    "category": "Career & Freelancing",
+    "title": "Write a skills evidence note",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Connect one skill to a small artifact that proves it.",
+    "url": "https://www.notion.so/templates/portfolio",
+    "practicalOutcome": "Write a claim, evidence link and what you learned.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-177"
+  },
+  {
+    "id": "fg-177",
+    "category": "Career & Freelancing",
+    "title": "Understand client scope",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "List deliverables, exclusions, timeline and acceptance criteria.",
+    "url": "https://www.atlassian.com/work-management/project-management/project-scope",
+    "practicalOutcome": "Draft a compact scope for a simple website.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-178"
+  },
+  {
+    "id": "fg-178",
+    "category": "Career & Freelancing",
+    "title": "Prepare a professional introduction",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Write a concise introduction focused on skills and evidence.",
+    "url": "https://www.careeronestop.org/",
+    "practicalOutcome": "Create a 4-sentence introduction without inflated claims.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-179"
+  },
+  {
+    "id": "fg-179",
+    "category": "Career & Freelancing",
+    "title": "Review a job description",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Extract required skills and compare them with current evidence.",
+    "url": "https://www.linkedin.com/help/linkedin",
+    "practicalOutcome": "Make a gap list with one next learning action.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-180"
+  },
+  {
+    "id": "fg-180",
+    "category": "Career & Freelancing",
+    "title": "Plan a portfolio case study",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Explain problem, process, result and limitations of one project.",
+    "url": "https://www.nngroup.com/articles/ux-case-study/",
+    "practicalOutcome": "Draft four headings for a truthful case study.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-181"
+  },
+  {
+    "id": "fg-181",
+    "category": "Career & Freelancing",
+    "title": "Practice clear status updates",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Write a brief update with done, next and blocked items.",
+    "url": "https://www.atlassian.com/team-playbook/plays/standups",
+    "practicalOutcome": "Produce a three-part progress update.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-182"
+  },
+  {
+    "id": "fg-182",
+    "category": "Career & Freelancing",
+    "title": "Learn basic estimation",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Break a small task into steps and estimate each one.",
+    "url": "https://www.atlassian.com/agile/project-management/estimation",
+    "practicalOutcome": "Create a task breakdown with a realistic total.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "career-&-freelancing",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-183",
+    "category": "Productivity",
+    "title": "Choose a single next action",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Turn a vague goal into one action that takes under 15 minutes.",
+    "url": "https://todoist.com/productivity-methods",
+    "practicalOutcome": "Write one observable next action.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "productivity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-184"
+  },
+  {
+    "id": "fg-184",
+    "category": "Productivity",
+    "title": "Plan tomorrow in three priorities",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Choose three outcomes and one optional quick win.",
+    "url": "https://todoist.com/productivity-methods/eisenhower-matrix",
+    "practicalOutcome": "Create a short plan that fits available time.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "productivity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-185"
+  },
+  {
+    "id": "fg-185",
+    "category": "Productivity",
+    "title": "Run a distraction review",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Notice one distraction pattern without judging yourself.",
+    "url": "https://www.nhs.uk/every-mind-matters/",
+    "practicalOutcome": "Write a trigger and one practical adjustment.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "productivity",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-186"
+  },
+  {
+    "id": "fg-186",
+    "category": "Productivity",
+    "title": "Create a revision prompt",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Turn one topic into three active-recall questions.",
+    "url": "https://www.learningscientists.org/",
+    "practicalOutcome": "Write three questions without looking at notes.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "productivity",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-187"
+  },
+  {
+    "id": "fg-187",
+    "category": "Productivity",
+    "title": "Use spaced review",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Schedule a short revisit of a recently learned idea.",
+    "url": "https://www.learningscientists.org/",
+    "practicalOutcome": "Choose a review date and one recall task.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "productivity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-188"
+  },
+  {
+    "id": "fg-188",
+    "category": "Productivity",
+    "title": "Prepare a study environment",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Remove one friction point and keep needed materials ready.",
+    "url": "https://www.edutopia.org/article/learning-strategies-students",
+    "practicalOutcome": "Write a two-minute start checklist.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "productivity",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-189"
+  },
+  {
+    "id": "fg-189",
+    "category": "Productivity",
+    "title": "Reflect on a completed session",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Record what was attempted, learned and left unclear.",
+    "url": "https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/",
+    "practicalOutcome": "Create one next step based on the reflection.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "productivity",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-190",
+    "category": "UI/UX Design",
+    "title": "Audit a screen hierarchy",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Identify the primary action and supporting information on a screen.",
+    "url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
+    "practicalOutcome": "Annotate one screen with its visual hierarchy.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ui/ux-design",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-191"
+  },
+  {
+    "id": "fg-191",
+    "category": "UI/UX Design",
+    "title": "Sketch a low-fidelity flow",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Draw three screens for one simple user task.",
+    "url": "https://www.figma.com/resource-library/",
+    "practicalOutcome": "Create a three-step flow with a clear start and end.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ui/ux-design",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-192"
+  },
+  {
+    "id": "fg-192",
+    "category": "UI/UX Design",
+    "title": "Check colour contrast",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Evaluate text contrast with an accessibility checker.",
+    "url": "https://webaim.org/resources/contrastchecker/",
+    "practicalOutcome": "Record one contrast ratio and improve a failing pair.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ui/ux-design",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-193"
+  },
+  {
+    "id": "fg-193",
+    "category": "UI/UX Design",
+    "title": "Write useful button labels",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Replace vague labels with action-specific wording.",
+    "url": "https://www.nngroup.com/articles/labeling/",
+    "practicalOutcome": "Rewrite five labels so the result is predictable.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ui/ux-design",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-194"
+  },
+  {
+    "id": "fg-194",
+    "category": "UI/UX Design",
+    "title": "Design an empty state",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Create helpful empty-state text and a next action.",
+    "url": "https://www.nngroup.com/articles/empty-state-interface-design/",
+    "practicalOutcome": "Draft a title, explanation and action.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ui/ux-design",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-195"
+  },
+  {
+    "id": "fg-195",
+    "category": "UI/UX Design",
+    "title": "Review spacing consistency",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Inspect a screen and identify inconsistent spacing values.",
+    "url": "https://m3.material.io/foundations/layout/understanding-layout/overview",
+    "practicalOutcome": "Define a small spacing scale and apply it.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ui/ux-design",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-196"
+  },
+  {
+    "id": "fg-196",
+    "category": "UI/UX Design",
+    "title": "Prototype one interaction",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Create a clickable prototype for a single task flow.",
+    "url": "https://help.figma.com/hc/en-us/categories/360002051613-Design",
+    "practicalOutcome": "Demonstrate the primary flow from start to completion.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ui/ux-design",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-197",
+    "category": "AI Fundamentals",
+    "title": "Understand training versus inference",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Explain the difference using a simple model example.",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "practicalOutcome": "Write a two-sentence distinction.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ai-fundamentals",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-198"
+  },
+  {
+    "id": "fg-198",
+    "category": "AI Fundamentals",
+    "title": "Explore a dataset responsibly",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Inspect columns, missing values and possible bias in a sample dataset.",
+    "url": "https://huggingface.co/learn",
+    "practicalOutcome": "Record three observations and one limitation.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ai-fundamentals",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-199"
+  },
+  {
+    "id": "fg-199",
+    "category": "AI Fundamentals",
+    "title": "Learn classification metrics",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Compare precision and recall with a simple example.",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+    "practicalOutcome": "Explain which metric matters for a chosen scenario.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ai-fundamentals",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-200"
+  },
+  {
+    "id": "fg-200",
+    "category": "AI Fundamentals",
+    "title": "Try a model card",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Read a model card and identify intended use and limitations.",
+    "url": "https://huggingface.co/docs/hub/model-cards",
+    "practicalOutcome": "Summarise intended use, risks and evaluation.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ai-fundamentals",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-201"
+  },
+  {
+    "id": "fg-201",
+    "category": "AI Fundamentals",
+    "title": "Understand overfitting",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Compare training and validation performance conceptually.",
+    "url": "https://developers.google.com/machine-learning/crash-course/overfitting",
+    "practicalOutcome": "Explain one way to reduce overfitting.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ai-fundamentals",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-202"
+  },
+  {
+    "id": "fg-202",
+    "category": "AI Fundamentals",
+    "title": "Write a careful AI prompt",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Specify task, context, output format and verification criteria.",
+    "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "practicalOutcome": "Create a prompt and a checklist to verify its answer.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ai-fundamentals",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-203"
+  },
+  {
+    "id": "fg-203",
+    "category": "AI Fundamentals",
+    "title": "Check an AI-generated claim",
+    "minutes": 10,
+    "level": "Beginner",
+    "objective": "Verify one factual claim against a primary source.",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "practicalOutcome": "Record the claim, source and confidence.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "ai-fundamentals",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": null
+  },
+  {
+    "id": "fg-204",
+    "category": "Communication",
+    "title": "Write a concise email",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Draft a subject and message with a clear request.",
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/index.html",
+    "practicalOutcome": "Produce a short email with context and one action.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "communication",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-205"
+  },
+  {
+    "id": "fg-205",
+    "category": "Communication",
+    "title": "Explain a technical idea simply",
+    "minutes": 5,
+    "level": "Intermediate",
+    "objective": "Explain one concept without jargon in three sentences.",
+    "url": "https://www.plainlanguage.gov/guidelines/",
+    "practicalOutcome": "Write a beginner-friendly explanation and example.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "communication",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-206"
+  },
+  {
+    "id": "fg-206",
+    "category": "Communication",
+    "title": "Practice active listening",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Use a short summary and clarifying question in a conversation.",
+    "url": "https://www.skillsyouneed.com/ips/active-listening.html",
+    "practicalOutcome": "Write one summary sentence and one open question.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "communication",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-207"
+  },
+  {
+    "id": "fg-207",
+    "category": "Communication",
+    "title": "Give constructive feedback",
+    "minutes": 15,
+    "level": "Beginner",
+    "objective": "Use a specific observation, impact and suggestion.",
+    "url": "https://www.atlassian.com/blog/teamwork/how-to-give-feedback",
+    "practicalOutcome": "Draft feedback that is respectful and actionable.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "communication",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-208"
+  },
+  {
+    "id": "fg-208",
+    "category": "Communication",
+    "title": "Present a small project",
+    "minutes": 5,
+    "level": "Beginner",
+    "objective": "Prepare a one-minute explanation of problem, solution and result.",
+    "url": "https://www.toastmasters.org/resources/public-speaking-tips",
+    "practicalOutcome": "Create a three-part speaking outline.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "communication",
+      "beginner",
+      "hands-on"
+    ],
+    "nextMission": "fg-209"
+  },
+  {
+    "id": "fg-209",
+    "category": "Communication",
+    "title": "Ask a better technical question",
+    "minutes": 10,
+    "level": "Intermediate",
+    "objective": "Include goal, what you tried, expected and actual result.",
+    "url": "https://stackoverflow.com/help/how-to-ask",
+    "practicalOutcome": "Draft a reproducible question with relevant context.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "communication",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": "fg-210"
+  },
+  {
+    "id": "fg-210",
+    "category": "Communication",
+    "title": "Summarise a learning session",
+    "minutes": 15,
+    "level": "Intermediate",
+    "objective": "Write a concise summary with one unresolved question.",
+    "url": "https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/",
+    "practicalOutcome": "Produce a five-line learning note.",
+    "checklist": [
+      "Complete the stated activity",
+      "Verify the result",
+      "Write one sentence about what you learned"
+    ],
+    "tags": [
+      "communication",
+      "intermediate",
+      "hands-on"
+    ],
+    "nextMission": null
+  }
+]
